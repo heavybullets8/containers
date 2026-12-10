@@ -2,7 +2,7 @@
 
 FROM public.ecr.aws/aws-cli/aws-cli:2.42.4@sha256:4a1a668837d5f97ced202e03827da1bc0b48cda946be89909cd7a02023f62921 AS aws-cli
 
-FROM ghcr.io/home-operations/actions-runner:2.338.2@sha256:2dd7caa094a425c041539447cb0e6ae63cda10b5242773764683b695b8fa5613
+FROM ghcr.io/home-operations/actions-runner:2.339.0@sha256:3e45750261eb93878836409c04d1cd7a36a1c4fa7e77de994d33cb8e70f9a1f2
 
 USER root
 
