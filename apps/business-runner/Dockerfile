@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM public.ecr.aws/aws-cli/aws-cli:2.42.4@sha256:4a1a668837d5f97ced202e03827da1bc0b48cda946be89909cd7a02023f62921 AS aws-cli
+FROM public.ecr.aws/aws-cli/aws-cli:2.43.7@sha256:7c55c4b0a46756763006bc78766dcbcbb30f1642f26a5ec73b31af255bff12bd AS aws-cli
 
 FROM ghcr.io/home-operations/actions-runner:2.339.0@sha256:3e45750261eb93878836409c04d1cd7a36a1c4fa7e77de994d33cb8e70f9a1f2
 
