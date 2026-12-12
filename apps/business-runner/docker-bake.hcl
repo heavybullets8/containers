@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=docker depName=ghcr.io/home-operations/actions-runner
-  default = "2.338.2"
+  default = "2.339.0"
 }
 
 variable "SOURCE" {
