@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=custom.servarr-stable depName=radarr versioning=loose
-  default = "7.0.3.10918"
+  default = "7.1.2.11103"
 }
 
 variable "SOURCE" {
