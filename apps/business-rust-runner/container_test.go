@@ -32,6 +32,8 @@ rustc --version | grep -F 'rustc 1.99.0 '
 cargo clippy --version
 cargo fmt --version
 cargo nextest --version
+/usr/lib/postgresql/19/bin/initdb --version
+/usr/lib/postgresql/19/bin/psql --version
 uv --version
 python3.14 --version
 uv venv --python 3.14 /tmp/venv

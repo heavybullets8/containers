@@ -17,14 +17,20 @@ USER root
 ADD --checksum=sha256:54dea5f6c2a26091578cf52a999cebc6b64df478d37ad4dce96376b711e3b27c \
     https://dl.google.com/linux/linux_signing_key.pub /usr/share/keyrings/google-chrome.asc
 
+ADD --checksum=sha256:0144068502a1eddd2a0280ede10ef607d1ec592ce819940991203941564e8e76 \
+    https://www.postgresql.org/media/keys/ACCC4CF8.asc /usr/share/keyrings/postgresql.asc
+
 RUN printf '%s\n' \
     'deb [arch=amd64 signed-by=/usr/share/keyrings/google-chrome.asc] https://dl.google.com/linux/chrome/deb/ stable main' \
     > /etc/apt/sources.list.d/google-chrome.list \
-    && chmod 644 /usr/share/keyrings/google-chrome.asc
+    && printf '%s\n' \
+    'deb [signed-by=/usr/share/keyrings/postgresql.asc] https://apt.postgresql.org/pub/repos/apt noble-pgdg main' \
+    > /etc/apt/sources.list.d/pgdg.list \
+    && chmod 644 /usr/share/keyrings/google-chrome.asc /usr/share/keyrings/postgresql.asc
 
 RUN apt-get update \
     && apt-get install --yes --no-install-recommends \
-    build-essential fonts-inter fonts-liberation fonts-noto-color-emoji google-chrome-stable \
+    build-essential fonts-inter fonts-liberation fonts-noto-color-emoji google-chrome-stable postgresql-19 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=uv /uv /uvx /usr/local/bin/
