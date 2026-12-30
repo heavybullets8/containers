@@ -2,7 +2,7 @@
 
 FROM docker.io/library/rust:1.99.0-slim-bookworm@sha256:2c3a22f0a5533ea2dd5a16627bc841228151faa2d4de2644ac9987e4a2f1f2fa AS rust
 # renovate: datasource=crate depName=cargo-nextest
-ARG NEXTEST_VERSION=0.9.154
+ARG NEXTEST_VERSION=0.9.155
 ARG NEXTEST_SHA256=4168dffaa1d41dd9490c7027e4f59fe654d0a139cebcc96bf418d42c7c4b0e31
 ADD --checksum=sha256:${NEXTEST_SHA256} \
     https://github.com/nextest-rs/nextest/releases/download/cargo-nextest-${NEXTEST_VERSION}/cargo-nextest-${NEXTEST_VERSION}-x86_64-unknown-linux-gnu.tar.gz /tmp/cargo-nextest.tar.gz
